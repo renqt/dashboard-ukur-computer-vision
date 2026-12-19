@@ -1,0 +1,4 @@
+# Tambahan hanya untuk menjalankan pengujian antarmuka dan membuat ulang gambar makalah
+-r requirements.txt
+playwright>=1.45
+matplotlib>=3.8
